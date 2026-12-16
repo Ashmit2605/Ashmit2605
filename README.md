@@ -1,104 +1,174 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=190&color=0:09090B,45:312E81,100:064E3B&text=ASHMIT%20OSTAWAL&fontSize=48&fontColor=F8FAFC&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%2F%20SOFTWARE%20ENGINEERING&descSize=13&descColor=A78BFA&descAlignY=65](https://capsule-render.vercel.app/api?type=venom\&height=190\&color=0:09090B,45:312E81,100:064E3B\&text=ASHMIT%20OSTAWAL\&fontSize=48\&fontColor=F8FAFC\&fontAlignY=42\&desc=FULL-STACK%20DEVELOPER%20%2F%20SOFTWARE%20ENGINEERING\&descSize=13\&descColor=A78BFA\&descAlignY=65)" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0A192F,100:164E63&text=Ashmit%20Ostawal&fontSize=48&fontColor=E6F1FF&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20Backend%20%7C%20Blockchain&descSize=16&descAlignY=62&descColor=9FEAF9" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&height=35&lines=Building+Full-Stack+Applications;Engineering+Backend+Systems;Exploring+Blockchain+%26+AI;Designing+Reliable+Software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=15\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=620\&height=35\&lines=Building+Full-Stack+Applications;Engineering+Backend+Systems;Exploring+Blockchain+%26+AI;Designing+Reliable+Software)" />
 
-### Building useful software, one problem at a time.
+\<br/>
 
-[LinkedIn](https://www.linkedin.com/in/ashmit-ostawal-68011528b/) ·
-[Email](mailto:ashmitostawal@gmail.com) ·
-[GitHub](https://github.com/Ashmit2605)
+\<a href="[https://github.com/Ashmit2605](https://github.com/Ashmit2605)">
+\<img src="[https://img.shields.io/badge/GitHub-Ashmit2605-18181B?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Ashmit2605-18181B?style=flat-square\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/ashmit-ostawal-68011528b/](https://www.linkedin.com/in/ashmit-ostawal-68011528b/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-18181B?style=flat-square&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-Connect-18181B?style=flat-square\&logo=linkedin\&logoColor=0A66C2)" />
+\</a>
+\<a href="mailto\:ashmitostawal\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-18181B?style=flat-square&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-Contact-18181B?style=flat-square\&logo=gmail\&logoColor=EA4335)" />
+\</a>
 
-</div>
-
----
-
-## About
-
-I'm a Computer Engineering student and Full-Stack Developer interested in building practical, scalable applications.
-
-I enjoy working across the stack, with a particular interest in backend systems, database architecture, blockchain technology, and AI-powered applications.
-
-Currently exploring better ways to design and build reliable software.
+\</div>
 
 ---
 
-## Tech Stack
+## `01 / SYSTEM_PROFILE`
 
-**Languages**
+```yaml
+developer:
+  name: Ashmit Ostawal
+  role: Full-Stack Developer
+  domain: Software Engineering
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,solidity&theme=dark" />
+specializations:
+  - Full-Stack Development
+  - Backend Engineering
+  - Database Architecture
+  - Blockchain Development
 
-**Frontend**
+interests:
+  - Scalable Applications
+  - AI-powered Systems
+  - Smart Contracts
+  - API Design
+```
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" />
+## `02 / TECHNICAL_STACK`
 
-**Backend & Databases**
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb&theme=dark" />
+**LANGUAGES**
 
-**Tools & Technologies**
+\<img src="[https://skillicons.dev/icons?i=js,ts,python,cpp,solidity&theme=dark](https://skillicons.dev/icons?i=js,ts,python,cpp,solidity\&theme=dark)" />
 
-<img src="https://skillicons.dev/icons?i=git,github,hardhat,postman,vscode&theme=dark" />
+**FRONTEND**
 
----
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind\&theme=dark)" />
 
-## Selected Projects
+**BACKEND**
 
-### 01. CertifyVault
-**Blockchain-Based Certificate Verification & Fraud Detection**
+\<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" />
 
-A certificate verification platform combining blockchain and AI-driven document analysis to identify potentially forged or manipulated academic certificates.
+**DATABASES & ORM**
 
-`React` `TypeScript` `Node.js` `PostgreSQL` `Solidity` `Hardhat`
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,mongodb\&theme=dark)" />
 
-[Repository](https://github.com/Ashmit2605/REPLACE_WITH_CERTIFYVAULT_REPO) · [Live Demo](REPLACE_WITH_CERTIFYVAULT_LIVE_URL)
+**DEVELOPER TOOLS**
 
-### 02. TrackCD
-**Research Contribution & Academic Tracking System**
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,postman,vscode\&theme=dark)" />
 
-A centralized platform for managing institutional research contributions, academic records, and intellectual property workflows.
+\</div>
 
-`React` `Node.js` `Express` `PostgreSQL` `Drizzle ORM`
+## `03 / SELECTED_PROJECTS`
 
-[Repository](https://github.com/Ashmit2605/REPLACE_WITH_TRACKCD_REPO) · [Live Demo](REPLACE_WITH_TRACKCD_LIVE_URL)
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### 03. Invennzy
+### `01` CertifyVault
+
+**Blockchain-Based Certificate Verification**
+
+AI-powered certificate analysis combined with blockchain-based verification and document integrity.
+
+```text
+FRONTEND    React / TypeScript
+BACKEND     Node.js / Express
+DATABASE    PostgreSQL
+BLOCKCHAIN  Solidity / Hardhat
+INTEGRITY   Cryptographic Hashing
+```
+
+`BLOCKCHAIN` `OCR` `FRAUD DETECTION`
+
+[REPOSITORY ↗](https://github.com/Ashmit2605/REPLACE_WITH_CERTIFYVAULT_REPO)
+
+\</td>
+\<td width="50%" valign="top">
+
+### `02` TrackCD
+
+**Research Contribution & Academic Tracking**
+
+Centralized institutional platform for research contributions, academic records, and intellectual property management.
+
+```text
+FRONTEND    React
+BACKEND     Node.js / Express
+DATABASE    PostgreSQL
+ORM         Drizzle
+AUTH        JWT / Google OAuth
+```
+
+`REST API` `ROLE-BASED ACCESS` `RESEARCH`
+
+[REPOSITORY ↗](https://github.com/Ashmit2605/REPLACE_WITH_TRACKCD_REPO)
+
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2" valign="top">
+
+### `03` Invennzy
+
 **Inventory Management System**
 
-A full-stack application designed to organize inventory operations and simplify stock management.
+Full-stack application for inventory operations and stock management.
 
-`React` `JavaScript` `Node.js` `Express` `MySQL`
+```text
+FRONTEND    React / JavaScript
+BACKEND     Node.js / Express
+DATABASE    MySQL
+ARCHITECTURE REST API
+```
 
-[Repository](https://github.com/Ashmit2605/REPLACE_WITH_INVENNZY_REPO) · [Live Demo](REPLACE_WITH_INVENNZY_LIVE_URL)
+`CRUD` `INVENTORY` `FULL-STACK`
 
----
+[REPOSITORY ↗](https://github.com/Ashmit2605/REPLACE_WITH_INVENNZY_REPO)
 
-## GitHub Activity
+\</td>
+\</tr>
+\</table>
 
-<div align="center">
+## `04 / GITHUB_STATISTICS`
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ashmit2605&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
+\<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashmit2605&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Ashmit2605&show_icons=true&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=34D399&text_color=D4D4D8&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Ashmit2605\&show_icons=true\&hide_border=true\&bg_color=09090B\&title_color=A78BFA\&icon_color=34D399\&text_color=D4D4D8\&rank_icon=github)" />
 
-<br/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ashmit2605&layout=compact&hide_border=true&bg_color=09090B&title_color=A78BFA&text_color=D4D4D8&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashmit2605\&layout=compact\&hide_border=true\&bg_color=09090B\&title_color=A78BFA\&text_color=D4D4D8\&langs_count=8)" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ashmit2605&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" />
+\</div>
 
-</div>
+## `05 / CONTRIBUTION_ACTIVITY`
 
----
+\<div align="center">
 
-<div align="center">
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Ashmit2605&bg_color=09090B&color=A78BFA&line=34D399&point=F8FAFC&area=true&area_color=312E81&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=Ashmit2605\&bg_color=09090B\&color=A78BFA\&line=34D399\&point=F8FAFC\&area=true\&area_color=312E81\&hide_border=true\&custom_title=Contribution%20Activity)" />
 
-### Let's connect.
+\</div>
 
-Open to conversations, collaboration, and interesting engineering problems.
+## `06 / CONNECT`
 
-[LinkedIn](https://www.linkedin.com/in/ashmit-ostawal-68011528b/) ·
-[Email](mailto:ashmitostawal@gmail.com)
+```bash
+$ git remote add connect https://github.com/Ashmit2605
+$ echo "Let's build something meaningful."
+```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:164E63,100:0A192F" />
+\<div align="center">
 
-</div>
+\<a href="[https://www.linkedin.com/in/ashmit-ostawal-68011528b/](https://www.linkedin.com/in/ashmit-ostawal-68011528b/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:ashmitostawal\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-059669?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-059669?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \<a href="[https://github.com/Ashmit2605](https://github.com/Ashmit2605)"> \<img src="[https://img.shields.io/badge/GITHUB-27272A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-27272A?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:064E3B,100:09090B](https://capsule-render.vercel.app/api?type=waving\&section=footer\&height=100\&color=0:064E3B,100:09090B)" />
+
+\</div>
